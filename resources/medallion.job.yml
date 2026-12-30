@@ -1,0 +1,10 @@
+# A serverless job (no cluster definition)
+resources:
+  jobs:
+    medallion_job:
+      name: medallion-job
+
+      tasks:
+        - task_key: hello
+          notebook_task:
+            notebook_path: ../src/hello.py
